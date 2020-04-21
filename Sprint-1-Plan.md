@@ -1,4 +1,4 @@
-**Darpan**
+**Darpan Shah**
 * Get Google Login Working
 * Set up login page
 * Display Google Account Info on Profile Page
