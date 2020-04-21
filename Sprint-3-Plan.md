@@ -15,7 +15,7 @@
 
 **Saloni Gupta**
 * Provide List view of passengers who joined ride on drivers side
-* Use API requests to get passengers into a rude
+* Use API requests to get passengers into a ride
 * Display available rides in app
 * Get information displayed in driver info
 
