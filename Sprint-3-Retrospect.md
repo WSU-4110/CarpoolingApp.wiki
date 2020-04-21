@@ -1,0 +1,1 @@
+Got the most amount of work done out of any sprint. Great communication and it looks like we have a fully functional app. Just need to clean up a bug or two before the presentation but otherwise we are all set. 
