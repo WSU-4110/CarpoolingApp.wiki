@@ -2,6 +2,7 @@
 * Implement Google Account as a Singleton variable
 * Work with Evan on getting GET and POST requests built for the API
 * Need requests for adding driver, passenger, passenger rating, and ride
+* Figure out how to do API requests in Android (Volley library)
 
 **Evan de Jesus**
 * Set up the pipeline
