@@ -1,0 +1,1 @@
+Good communication and we made a great deal of progress. We completed everything on our sprint 2 plan. Just need to make sure we span our work out more so we do not end up doing it all in one weekend for the next sprint.
